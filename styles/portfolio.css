@@ -1,0 +1,52 @@
+
+*{margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+
+
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+nav .menu{
+    display: flex;
+     list-style-type: none;
+     gap:47px;
+}
+nav .menu a{
+    font-size:20px;
+    color:#474747;
+    text-decoration:none;
+    text-align:center;
+}
+.btn{
+    color: white;
+    background-color:#FD6E0A;
+    width:150px;
+    height:65px;
+    border:none;
+    border-radius: 5px;
+    padding:18px 35px;
+    font-size:20px;
+    font-weight:bold
+}
+.logo h2{
+    font-size: 45px;
+    font-weight:900px;
+}
+header{
+    background-color: #FFF8F3;
+    padding-top: 50px;
+}
+nav{
+    width:71%;
+    max-width:1140px;
+    margin:0px auto;
+    justify-content:space-around;
+    display:flex;
+    align-items:center;
+
+}
