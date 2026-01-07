@@ -31,7 +31,23 @@ nav .menu a{
     border-radius: 5px;
     padding:18px 35px;
     font-size:20px;
-    font-weight:bold
+    font-weight:bold;
+    cursor: pointer;
+}
+.section-heading{
+    max-width: 827px;
+    text-align: center;
+}
+section-heading h2{
+   font-size: 35px; 
+   margin-bottom: 30px;
+
+}
+section-heading p{
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    color:#757575;
 }
 .logo h2{
     font-size: 45px;
@@ -39,6 +55,9 @@ nav .menu a{
 }
 header{
     background-color: #FFF8F3;
+    background:url("../images/developer.png"), url("../images/header_bg.png"),#FFF8F3;
+    background-position: top left, bottom right,;
+    background-repeat: no-repeat;
     padding-top: 50px;
 }
 nav{
@@ -49,4 +68,66 @@ nav{
     display:flex;
     align-items:center;
 
+}
+#Banner{
+   /* border: 1px solid red;*/
+    margin: 46px 38px 0px 230px;
+    display:flex;
+    justify-content:space-between;
+}
+
+#Banner .banner-content{
+   max-width :885px; 
+}
+
+#Banner .banner-content h2{
+    font-size:45px;
+    color: #474747;
+    font-weight:600;
+    margin-bottom: 5px;
+
+}
+#Banner .banner-content h1{
+    font-size: 85px;
+    color: #181818;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+#Banner .banner-content P{
+    font-size: 18px;
+    color:#757575 ;
+    line-height:30px;
+   
+}
+#banner .banner image{
+    max-width:585px;
+    vertical-align:middle;
+}
+#about{
+    padding-top: 130px;
+
+}
+#about .about-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align:center;
+    background-color:#FFF8F3;
+    padding:131px 157px;
+}
+#about .about-container .about-info{
+    display: flex;
+    justify-content:space-between;
+
+}
+.about-info .info-card p {
+line-height:30px;
+font-size: 20px;
+color: #757575;
+
+}
+.about-info .info-card h4{
+font-size: 20px;}
+.about-info .info-card{
+    margin-top: 30px;
 }
